@@ -14,6 +14,9 @@ npm run dev
 ```
 Then open the localhost URL shown in the terminal.
 
+## Live preview
+- Netlify: https://6932af427c34a6d0254bcf9c--strip-clone.netlify.app/
+
 ## Build
 ```bash
 npm run build
